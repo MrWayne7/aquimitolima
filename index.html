@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aquí mi Tolima · Tamales y lechona tolimense en Bogotá desde 1986</title>
+<meta name="description" content="Tamales y lechona del Tolima en Bogotá desde 1986. Sedes en Cantalejo, Suba y Villa del Prado. Domicilios en Suba y Usaquén y lechona para eventos de 20 a 200 platos.">
+<meta name="theme-color" content="#14301F">
+<meta property="og:type" content="restaurant">
+<meta property="og:title" content="Aquí mi Tolima · Tamales y lechona desde 1986">
+<meta property="og:description" content="El tamal y la lechona del Tolima, en el norte de Bogotá. Pide por WhatsApp.">
+<meta property="og:locale" content="es_CO">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314301F'/%3E%3Cpath d='M14 40 32 18l18 22-18 8z' fill='%2357A05A'/%3E%3Cpath d='M14 40l18 8 18-8' stroke='%23E9B84A' stroke-width='3' fill='none'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/fraunces-latin-full-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Aquí mi Tolima",
+  "description": "Tamales y lechona tolimense en Bogotá desde 1986.",
+  "servesCuisine": ["Colombiana", "Tolimense"],
+  "foundingDate": "1986",
+  "telephone": "+57 320 420 1233",
+  "priceRange": "$",
+  "sameAs": ["https://www.instagram.com/aquimitolimacol/"],
+  "department": [
+    {"@type": "Restaurant", "name": "Aquí mi Tolima · Cantalejo", "address": {"@type": "PostalAddress", "streetAddress": "Carrera 56 #160-67", "addressLocality": "Bogotá", "postalCode": "110010", "addressCountry": "CO"}},
+    {"@type": "Restaurant", "name": "Aquí mi Tolima · Fábrica Suba", "address": {"@type": "PostalAddress", "streetAddress": "Carrera 99a #158-21", "addressLocality": "Bogotá", "addressCountry": "CO"}},
+    {"@type": "Restaurant", "name": "Aquí mi Tolima · Villa del Prado", "address": {"@type": "PostalAddress", "streetAddress": "Carrera 49b #170-62", "addressLocality": "Bogotá", "addressCountry": "CO"}}
+  ]
+}
+</script>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="brand" href="#top" aria-label="Aquí mi Tolima, inicio">
+    <span class="brand__name">Aquí mi <em>Tolima</em></span>
+    <span class="brand__tag">Tamales &amp; lechona · 1986</span>
+  </a>
+  <nav class="nav__links" aria-label="Secciones">
+    <a href="#menu">Menú</a>
+    <a href="#galeria">Fotos</a>
+    <a href="#eventos">Eventos</a>
+    <a href="#sedes">Sedes</a>
+  </nav>
+  <a class="btn btn--small" href="https://wa.me/573204201233" target="_blank" rel="noopener">Pedir</a>
+</header>
+
+<main id="top">
+
+  <!-- HERO: tamal 3D que se desamarra con el scroll -->
+  <section class="hero" id="hero" aria-label="Presentación">
+    <div class="hero__stage">
+      <canvas id="tamal" aria-hidden="true"></canvas>
+      <div class="hero__fallback" aria-hidden="true"></div>
+
+      <div class="hero__copy">
+        <p class="eyebrow">Tamales y lechona tolimense · Bogotá</p>
+        <h1 class="hero__title">
+          <span class="line"><span>Hoja de plátano,</span></span>
+          <span class="line"><span>fogón y <em>cuarenta</em></span></span>
+          <span class="line"><span>años de paciencia.</span></span>
+        </h1>
+      </div>
+
+      <ol class="hero__steps" aria-hidden="true">
+        <li class="is-on">Se amarra a mano.</li>
+        <li>Se abre en tu mesa.</li>
+        <li>Y sabe a casa.</li>
+      </ol>
+
+      <div class="hero__meta">
+        <span class="pill"><i class="dot"></i> Vie a dom y festivos · desde las 7 a. m.</span>
+        <a class="btn" href="#menu">Ver el menú</a>
+      </div>
+      <div class="hero__scroll" aria-hidden="true"><span>Desliza para abrirlo</span><i></i></div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee__track">
+      <span>Tamal tolimense</span><b>✳</b><span>Lechona</span><b>✳</b><span>Lechoniado</span><b>✳</b><span>Domicilios en Suba y Usaquén</span><b>✳</b><span>Lechona para eventos</span><b>✳</b>
+      <span>Tamal tolimense</span><b>✳</b><span>Lechona</span><b>✳</b><span>Lechoniado</span><b>✳</b><span>Domicilios en Suba y Usaquén</span><b>✳</b><span>Lechona para eventos</span><b>✳</b>
+    </div>
+  </div>
+
+  <!-- NAVIDAD (solo dic–6 ene) -->
+  <section class="xmas" id="navidad" hidden aria-labelledby="xmas-title">
+    <div class="xmas__inner">
+      <p class="eyebrow eyebrow--light">Temporada navideña</p>
+      <h2 id="xmas-title" class="reveal">Ya estamos agendando <em>novenas</em>, reuniones y eventos.</h2>
+      <div class="xmas__grid">
+        <div><b>Todo diciembre</b><span>Villa del Prado abre de 7 a. m. a 9 p. m.</span></div>
+        <div><b>7 · 8 · 24 · 25 · 31 dic y 1 ene</b><span>Atendemos en nuestras sedes.</span></div>
+        <div><b>Pide con tiempo</b><span>Tamales y lechona para tu celebración, con domicilio.</span></div>
+      </div>
+      <a class="btn btn--gold" id="xmas-cta" href="#" target="_blank" rel="noopener">Agendar mi pedido de Navidad</a>
+    </div>
+  </section>
+
+  <!-- DESDE 1986 -->
+  <section class="since" aria-labelledby="since-title">
+    <div class="since__num" aria-hidden="true"><span data-count="40">0</span><small>años</small></div>
+    <div class="since__text">
+      <p class="eyebrow">Desde 1986</p>
+      <h2 id="since-title" class="reveal">La receta es del Tolima. <em>La costumbre</em> es de fin de semana.</h2>
+      <p class="reveal">Tamales grandes, bien rellenos y amarrados en hoja de plátano. Lechona para compartir y el lechoniado, que junta las dos cosas. Es el desayuno de fin de semana que te recuerda a casa, en tres sedes del norte de Bogotá o en la puerta de tu casa.</p>
+      <ul class="facts reveal">
+        <li><b>Planta propia</b><span>En Suba, donde se hace cada tamal y cada porción de lechona.</span></li>
+        <li><b>3 sedes</b><span>Cantalejo, Fábrica Suba y Villa del Prado, que abrió en septiembre de 2026.</span></li>
+        <li><b>Equipo capacitado</b><span>En bioseguridad y en servicio al cliente.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- GALERÍA: fotos reales de su Instagram -->
+  <section class="gallery" id="galeria" aria-labelledby="gal-title">
+    <div class="gallery__pin">
+      <header class="gallery__head">
+        <p class="eyebrow">Así se ve de verdad</p>
+        <h2 id="gal-title">Sin filtro de <em>catálogo</em>.</h2>
+        <p class="gallery__credit">Fotos de <a href="https://www.instagram.com/aquimitolimacol/" target="_blank" rel="noopener">@aquimitolimacol</a></p>
+      </header>
+      <div class="gallery__track" id="gallery-track">
+        <figure class="ph ph--tall"><img src="img/tamal-amarrado.jpg" alt="Tamal tolimense amarrado en hoja de plátano" loading="lazy" style="object-position:50% 20%"><figcaption>Amarrado a mano</figcaption></figure>
+        <figure class="ph"><img src="img/tamal-detalle.jpg" alt="Tamal abierto con colombina de pollo, huevo y zanahoria" loading="lazy"><figcaption>Colombina, huevo y zanahoria</figcaption></figure>
+        <figure class="ph ph--wide"><img src="img/lechona-plato.jpg" alt="Plato de lechona tolimense sobre hoja" loading="lazy"><figcaption>Cuero, arroz y carne</figcaption></figure>
+        <figure class="ph ph--tall"><img src="img/tamal-abierto.jpg" alt="Tamal recién abierto en sus hojas" loading="lazy"><figcaption>Recién abierto</figcaption></figure>
+        <figure class="ph"><img src="img/lechona-arepa.jpg" alt="Lechona con arepa" loading="lazy"><figcaption>Con arepa, como debe ser</figcaption></figure>
+        <figure class="ph ph--wide"><img src="img/mesa.jpg" alt="Mesa con tamales para compartir" loading="lazy"><figcaption>Fin de semana en familia</figcaption></figure>
+        <figure class="ph ph--tall"><img src="img/lechoniado-plato.jpg" alt="Lechoniado: tamal y lechona" loading="lazy"><figcaption>Lechoniado</figcaption></figure>
+        <figure class="ph"><img src="img/tamales-envueltos.jpg" alt="Tamales envueltos listos para llevar" loading="lazy"><figcaption>Listos para llevar</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- MENÚ + PEDIDO -->
+  <section class="menu" id="menu" aria-labelledby="menu-title">
+    <header class="section-head">
+      <p class="eyebrow">La carta</p>
+      <h2 id="menu-title" class="reveal">Arma tu pedido. <em>Te lo mandamos</em> por WhatsApp.</h2>
+      <p class="section-head__note">Toca + para sumar. Al final te armamos el mensaje con todo y el total.</p>
+    </header>
+
+    <div class="menu__tabs" role="tablist" aria-label="Categorías">
+      <button role="tab" aria-selected="true" data-tab="tamales">Tamales</button>
+      <button role="tab" aria-selected="false" data-tab="lechona">Lechona</button>
+      <button role="tab" aria-selected="false" data-tab="lechoniado">Lechoniado</button>
+    </div>
+
+    <div class="menu__list" id="menu-list" aria-live="polite"></div>
+    <p class="menu__fine">Precios publicados por Aquí mi Tolima. Confírmalos al pedir.</p>
+  </section>
+
+  <!-- EVENTOS -->
+  <section class="events" id="eventos" aria-labelledby="events-title">
+    <div class="events__inner">
+      <div class="events__copy">
+        <p class="eyebrow eyebrow--light">Lechona para eventos</p>
+        <h2 id="events-title" class="reveal">¿Cuántos van a <em>comer</em>?</h2>
+        <p class="reveal">Cumpleaños, primeras comuniones, la novena, la reunión de la oficina. Cajines desde 20 platos y lechonas hasta 200. Incluye platos, cubiertos y arepas, con domicilio gratis en Bogotá.</p>
+      </div>
+
+      <div class="calc" aria-label="Calculadora de lechona">
+        <label class="calc__label" for="guests">Invitados</label>
+        <output class="calc__guests" id="guests-out" for="guests">60</output>
+        <input type="range" id="guests" min="10" max="200" step="5" value="60">
+        <div class="calc__scale" aria-hidden="true"><span>10</span><span>100</span><span>200</span></div>
+
+        <div class="calc__result">
+          <span class="calc__kicker">Te recomendamos</span>
+          <strong id="calc-pick">Lechona × 60 platos</strong>
+          <span id="calc-note" class="calc__note">Justo para tu grupo.</span>
+        </div>
+        <a class="btn btn--gold" id="calc-cta" href="#" target="_blank" rel="noopener">Cotizar por WhatsApp</a>
+
+        <div class="calc__sizes" aria-label="Tamaños disponibles">
+          <div><span>Cajines</span><p>20 · 30 · 40 platos</p></div>
+          <div><span>Lechonas</span><p>50 · 60 · 70 · 80 · 100 · 120 · 150 · 200 platos</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMBOS Y NEGOCIOS -->
+  <section class="duo" aria-label="Combos y pedidos para negocios">
+    <article class="duo__card reveal">
+      <p class="eyebrow">Combos para la casa</p>
+      <h3>El desayuno del domingo, <em>completo</em>.</h3>
+      <ul>
+        <li>Tamales tradicionales</li>
+        <li>Lechona tolimense</li>
+        <li>Pan o arepa</li>
+        <li>Gaseosa de 1,5 L</li>
+        <li>Domicilio gratis</li>
+      </ul>
+      <p class="duo__note">¿Quieres más? Agranda tu combo con 180 g más de lechona por $6.000.</p>
+      <a class="btn" id="combo-cta" href="#" target="_blank" rel="noopener">Preguntar por los combos</a>
+    </article>
+    <article class="duo__card duo__card--dark reveal">
+      <p class="eyebrow eyebrow--light">Para negocios</p>
+      <h3>¿Tienes panadería, cafetería o tienda? <em>Vende</em> nuestros tamales.</h3>
+      <ul>
+        <li>Calidad casera, por cantidad</li>
+        <li>Entregas puntuales</li>
+        <li>Precio especial para negocios</li>
+        <li>Domicilio gratis en Bogotá</li>
+      </ul>
+      <a class="btn btn--gold" id="b2b-cta" href="#" target="_blank" rel="noopener">Quiero ser punto de venta</a>
+    </article>
+  </section>
+
+  <!-- SEDES -->
+  <section class="sedes" id="sedes" aria-labelledby="sedes-title">
+    <header class="section-head">
+      <p class="eyebrow">Sedes</p>
+      <h2 id="sedes-title" class="reveal">Tres puertas en el norte. <em>Una sola</em> receta.</h2>
+    </header>
+    <div class="sedes__notice" id="dec-notice" hidden>
+      <strong>Diciembre</strong> Villa del Prado abre todos los días de 7 a. m. a 9 p. m.
+    </div>
+    <div class="sedes__list" id="sedes-list"></div>
+  </section>
+
+  <!-- DOMICILIOS -->
+  <section class="delivery" aria-labelledby="delivery-title">
+    <p class="eyebrow">Domicilios</p>
+    <h2 id="delivery-title" class="delivery__title reveal">Suba y Usaquén, <em>sin salir</em> de la cobija.</h2>
+    <div class="delivery__phones">
+      <a href="https://wa.me/573204201233" target="_blank" rel="noopener"><span>WhatsApp</span>320 420 1233</a>
+      <a href="https://wa.me/573219402941" target="_blank" rel="noopener"><span>WhatsApp</span>321 940 2941</a>
+    </div>
+  </section>
+  <!-- PREGUNTAS -->
+  <section class="faq" id="preguntas" aria-labelledby="faq-title">
+    <header class="section-head">
+      <p class="eyebrow">Preguntas</p>
+      <h2 id="faq-title" class="reveal">Lo que siempre nos <em>preguntan</em>.</h2>
+    </header>
+    <div class="faq__list">
+      <details open>
+        <summary>¿Cómo caliento mi tamal en el microondas?</summary>
+        <ol>
+          <li>Saca el tamal de la nevera en una bolsa y ponlo en un plato apto para microondas.</li>
+          <li>Agrega 3 cucharadas de agua dentro de la bolsa.</li>
+          <li>Caliéntalo 10 minutos. El tiempo cambia según la potencia de tu microondas.</li>
+          <li>Déjalo reposar 1 minuto y listo: queda caliente y suave.</li>
+        </ol>
+      </details>
+      <details>
+        <summary>¿Qué es el lechoniado?</summary>
+        <p>Tamal y lechona en el mismo plato, para cuando no quieres escoger. Viene en tamaño pequeño, mediano y grande.</p>
+      </details>
+      <details>
+        <summary>¿Hacen domicilios?</summary>
+        <p>Sí, en Suba y Usaquén. Pide por WhatsApp al 320 420 1233 o al 321 940 2941. La lechona para eventos tiene domicilio gratis en Bogotá.</p>
+      </details>
+      <details>
+        <summary>¿Cómo se sirve una lechona?</summary>
+        <p>En el Tolima la lechona no se sirve de cualquier manera: cada porción lleva su equilibrio de cuero, arroz y carne. Para eventos la llevamos con platos, cubiertos y arepas.</p>
+      </details>
+      <details>
+        <summary>¿Con cuánto tiempo pido para un evento?</summary>
+        <p>Entre más pronto, mejor, sobre todo en diciembre. Escríbenos con la fecha y el número de invitados y te confirmamos.</p>
+      </details>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="foot__big" aria-hidden="true">Aquí mi <em>Tolima</em></p>
+  <div class="foot__row">
+    <p>Tamales y lechona · Bogotá · Desde 1986</p>
+    <a href="https://www.instagram.com/aquimitolimacol/" target="_blank" rel="noopener">Instagram @aquimitolimacol</a>
+    <p class="foot__credit">Sitio por <a href="#" rel="noopener">BASHI</a></p>
+  </div>
+</footer>
+
+<!-- Barra de pedido -->
+<aside class="cart" id="cart" aria-label="Tu pedido" hidden>
+  <div class="cart__info">
+    <span class="cart__count" id="cart-count">0 productos</span>
+    <strong class="cart__total" id="cart-total">$0</strong>
+  </div>
+  <a class="btn btn--gold" id="cart-send" href="#" target="_blank" rel="noopener">Enviar pedido</a>
+</aside>
+
+<script type="importmap">
+{ "imports": { "three": "./vendor/three.module.js" } }
+</script>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script type="module" src="main.js"></script>
+</body>
+</html>
