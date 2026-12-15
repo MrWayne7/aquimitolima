@@ -96,7 +96,7 @@ const cartEl = document.getElementById('cart');
 function renderMenu(cat) {
   list.innerHTML = MENU.filter(i => i.cat === cat).map(i => `
     <article class="item item--photo" data-id="${i.id}">
-      <div class="item__ph"><img src="img/${i.img}.jpg" alt="" loading="lazy" onerror="this.parentNode.classList.add('img-missing')"></div>
+      <div class="item__ph"><img src="img/${i.img}.webp" alt="" loading="lazy" onerror="this.parentNode.classList.add('img-missing')"></div>
       <div class="item__info">
         <h3 class="item__name">${i.name}${i.tag ? `<small>${i.tag}</small>` : ''}</h3>
         <p class="item__desc">${i.desc}</p>

@@ -1,0 +1,21 @@
+_img-originales
+assets/originales
+_comparaciones
+*.antes-*
+
+# .jpg que ya nadie referencia: el sitio sirve el .webp.
+# Los originales viven en _img-originales/.
+img/lechona-arepa.jpg
+img/lechoniado-plato.jpg
+img/lechoniado.jpg
+img/mesa.jpg
+img/sede.jpg
+img/tamal-abierto.jpg
+img/tamal-amarrado.jpg
+img/tamal-corte.jpg
+img/tamal-detalle.jpg
+img/tamal-grande.jpg
+img/tamal-mediano.jpg
+img/tamal-plato.jpg
+img/tamal-solo-pollo.jpg
+img/tamales-envueltos.jpg
